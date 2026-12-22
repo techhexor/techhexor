@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Md Rifat Hossain. I automate the boring work and fix the broken stuff.">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#dcdfd6"/></pattern>
+    <clipPath id="c"><rect width="1200" height="320" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="320" fill="#f5f6f1"/>
+    <rect width="1200" height="320" fill="url(#g)"/>
+    <rect width="8" height="320" fill="#3f7a0c"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="60" y="92" font-size="24" fill="#59615c">Md Rifat Hossain</text>
+    <text x="60" y="158" font-size="50" font-weight="700" fill="#101311">I <tspan fill="#3f7a0c">automate</tspan> the boring work</text>
+    <text x="60" y="218" font-size="50" font-weight="700" fill="#101311">and fix the broken stuff.</text>
+    <text x="60" y="268" font-size="22" fill="#59615c">Python automation and technical support, from Dhaka</text>
+  </g>
+  <rect x="800" y="56" width="340" height="208" rx="14" fill="#ffffff" stroke="#dcdfd6"/>
+  <circle cx="824" cy="80" r="6" fill="#ff5f57"/><circle cx="844" cy="80" r="6" fill="#febc2e"/><circle cx="864" cy="80" r="6" fill="#28c840"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="19" fill="#101311">
+    <text x="824" y="126"><tspan fill="#3f7a0c">$</tspan> fiverr --stats</text>
+    <text x="824" y="160">4.9 rating, 329 reviews</text>
+    <text x="824" y="190">507+ orders, 318 clients</text>
+    <text x="824" y="232"><tspan fill="#3f7a0c">$</tspan> ready for your task_</text>
+  </g>
+</svg>
