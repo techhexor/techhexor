@@ -25,7 +25,7 @@ That mix is useful: I know what slows a support team or a small shop down, and I
 | **Live chat reply bot** | Checks product availability and drafts replies for a human agent. | Python, Crisp API |
 | **FamilyGuard** | Blocks content on a schedule for a whole network, with Telegram alerts. | Raspberry Pi, Pi-hole, Python |
 
-These run on private code. [See how each one works](https://towhidrifat.pages.dev/#work) on my portfolio.
+These run on private code. [See how each one works](https://towhidrifat.pages.dev/#work) on my portfolio, or read the case studies: [Crisp AI reply bot](https://towhidrifat.pages.dev/work/crisp-ai-reply-bot/) and [FamilyGuard](https://towhidrifat.pages.dev/work/familyguard-pihole-schedule/).
 
 ## Tools I use
 
